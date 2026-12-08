@@ -22,7 +22,7 @@ Developing high performance applications using OpenMP and SIMD Vectorization
 | **Performance** |  Multithreading (OpenMP, TBB), SIMD Vectorization (AVX2) |
 | **Geometry** | KD-Tree, Spatial Hashing, Voxelization |
 | **Graphics** | OpenGL |
-| **Tools ** | Git, GDB, Visual Studio Debugger |
+| **Tools** | Git, GDB, Visual Studio Debugger |
 
 ---
 
