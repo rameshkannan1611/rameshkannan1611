@@ -28,7 +28,7 @@ Developing high performance applications using OpenMP and SIMD Vectorization
 
 ### 🚀 Personal Engineering Marvels
 
-**[3D-Point-Plotting-System](https://github.com/kabilankumar36/3D-Point-Plotting-System)**
+**[3D-Point-Plotting-System](https://github.com/rameshkannan1611/3D-Point-Plotting-System)**
   * A real time **3D coordinate points visualization** developed with wxWidgets, OpenGL, C++14. The representation is held with perspective viewing and handles millions of nodes positions. The **PAN, ZOOM, ROTATE** actions are optimized for better model interpretation*
 
 
