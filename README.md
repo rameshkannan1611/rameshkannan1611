@@ -5,7 +5,7 @@ Developing high performance applications using OpenMP and SIMD Vectorization
 ---
 
 ### About ME 🤓
-* 🛠️ I am a Mechanical Engineering graduate, has knowledge of Computational Geomtery, Meshing Algorithms, CAD Discretization, CPU Architecure, Cache line Optimization, so technically a Mechanical-Computer Scientist.
+* 🛠️ I am a **Mechanical Engineering graduate**, has knowledge of Computational Geomtery, Meshing Algorithms, CAD Discretization, CPU Architecure, Cache line Optimization, so technically a Mechanical-Computer Scientist.
 * 💻 I am a **CAE Software Engineer** specializing in optimizing of high-performance geometry kernels. My core expertise lies in modernizing legacy engineering tools using **Modern C++ (RAII, Move Semantics, Design Patterns)** and accelerating solvers using **Parallel Algorithms (OpenMP, AVX2)**.
 * 📡 I am interested in building this that gains my focus. I learnt about deep learning, neural networks, lenear and logistic regresions, gradian descents, linear algebra, matrix calculus, etc., which are very much the basic requirement for AI model generation.
 * 🛒 I build thing to work for other improtant projects, like **Linus Torvalds** built the git to work with **Linux**.
